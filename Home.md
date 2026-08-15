@@ -31,3 +31,7 @@ its important to note, you are no longer the Player.  You are your character.
 Upon that characters death, you'll create a new one, free of the relationships built in your past life.
 As you play, you'll unlock more options in the character creator, with the ability to change your race, sub race, starting abilities, and various other stats.
 But as its rouge-lite inspired, you'll have to earn that right!
+
+Once you join the world, you can begin your search for a settlement, fight demons/vampires/werewolves or maybe you want to side with evil.
+Maybe you want to wipe out the villages you find, befriend the vampires/werewolves.  Sell your soul and become a demon yourself..
+The world is full of options, choices you make potentially though every action.
